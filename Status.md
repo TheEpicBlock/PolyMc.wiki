@@ -1,7 +1,7 @@
-# Status of the project so far <img align="left" width="100" height="100" src="/Images/Green.png">
-:green_square: PolyMc provides good support for this. You can decently use a mod with these with a vanilla client, as far as that is possible.  
-:orange_square: These won't crash the client. You can still play with these but you might not be able to fully use them.  
-:red_square: PolyMc doesn't support this yet. They might crash the client, they might not.
+# Status of the project so far
+<img align="left" width="20" height="20" src="https://raw.githubusercontent.com/wiki/TheEpicBlock/PolyMc/Images/Green.png"> PolyMc provides good support for this. You can decently use a mod with these with a vanilla client, as far as that is possible.  
+<img align="left" width="20" height="20" src="https://raw.githubusercontent.com/wiki/TheEpicBlock/PolyMc/Images/Orange.png"> These won't crash the client. You can still play with these but you might not be able to fully use them.  
+<img align="left" width="20" height="20" src="https://raw.githubusercontent.com/wiki/TheEpicBlock/PolyMc/Images/Red.png"> PolyMc doesn't support this yet. They might crash the client, they might not.
 ## Items
 :green_square: 95% of tested items work fully with a vanilla client. For some advanced items they might not display properly though.
 ## Blocks
