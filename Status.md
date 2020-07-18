@@ -11,6 +11,8 @@ Blocks are currently being worked on.
 GUIs are not supported yet. It is unknown what will happen when trying to access a modded GUI.
 ## Entities <img align="right" width="400" height="20" src="https://raw.githubusercontent.com/wiki/TheEpicBlock/PolyMc/Images/Red.png">
 Entities are not supported yet. It is unknown what will happen when trying to display a modded entity.
+## Sounds <img align="right" width="400" height="20" src="https://raw.githubusercontent.com/wiki/TheEpicBlock/PolyMc/Images/Red.png">
+Custom sounds won't crash the client and won't do anything. PolyMc will provide support for custom sounds soon.
 ## Recipes <img align="right" width="400" height="20" src="https://raw.githubusercontent.com/wiki/TheEpicBlock/PolyMc/Images/Orange.png">
 Custom recipes will work in a crafting table or other crafting station. But when using custom recipe *types* (custom serializer), your recipe won't display in the clients recipe book.
 ## Packets <img align="right" width="400" height="20" src="https://raw.githubusercontent.com/wiki/TheEpicBlock/PolyMc/Images/Orange.png">
