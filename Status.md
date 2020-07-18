@@ -6,7 +6,6 @@
 95% of tested items work fully with a vanilla client. For some advanced items they might not display properly though.
 ## Blocks <img align="right" width="400" height="20" src="https://raw.githubusercontent.com/wiki/TheEpicBlock/PolyMc/Images/Orange.png">
 Blocks are being worked on. Full blocks already work completely. Transparent full blocks kind of work. Other blocks will just display as stone.
-Blocks are currently being worked on.
 ## GUIs <img align="right" width="400" height="20" src="https://raw.githubusercontent.com/wiki/TheEpicBlock/PolyMc/Images/Red.png">
 GUIs are not supported yet. It is unknown what will happen when trying to access a modded GUI.
 ## Entities <img align="right" width="400" height="20" src="https://raw.githubusercontent.com/wiki/TheEpicBlock/PolyMc/Images/Red.png">
