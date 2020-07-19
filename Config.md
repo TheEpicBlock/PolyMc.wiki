@@ -2,6 +2,9 @@
 PolyMc provides a config in `config/polymc.json`.
 The default config can be found [here](https://github.com/TheEpicBlock/PolyMc/blob/master/src/main/resources/defaultconfig.json)
 
+- [Disabled mixins](#Disabled_mixins)
+- []
+
 ## Disabled mixins
 The primary way to configure PolyMc is to disable mixins. This is similar to Lithiums config. Just put the string of the mixin in the [`disabledMixins`](https://github.com/TheEpicBlock/PolyMc/blob/master/src/main/resources/defaultconfig.json#L2) list to disable the mixin.  
 Here is a list of all mixins and what they do:  
@@ -15,3 +18,7 @@ Minecraft syncs the entire recipe library when the client joins. With mods, this
 This is the actual hook that swaps the serverside item with the clientside one right before it gets sent to the client. Disabling this will result in no items being replaced.
 #### `item.InventoryDesyncPatch`
 Minecraft checks to see if the inventories are out of sync. When it's out of sync it'll resend the entire inventory. But when using PolyMC a desync is usually intentional. This patch checks if the desync is a good desync or a bad desync. If it's a good desync it won't resend the inventory since everything is fine.
+## resourcepack
+Settings related to the generation of resourcepacks
+#### `advancedDiscovery`
+When enabled all assets of all mods get copied to a temporary file first. If you're having issues with PolyMc not being able to find assets try enabling this.
