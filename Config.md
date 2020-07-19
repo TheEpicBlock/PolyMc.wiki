@@ -2,8 +2,8 @@
 PolyMc provides a config in `config/polymc.json`.
 The default config can be found [here](https://github.com/TheEpicBlock/PolyMc/blob/master/src/main/resources/defaultconfig.json)
 
-- [Disabled mixins](#Disabled_mixins)
-- []
+- [Disabled mixins](#disabled-mixins)
+- [Resourcepack generation settings](#resourcepack)
 
 ## Disabled mixins
 The primary way to configure PolyMc is to disable mixins. This is similar to Lithiums config. Just put the string of the mixin in the [`disabledMixins`](https://github.com/TheEpicBlock/PolyMc/blob/master/src/main/resources/defaultconfig.json#L2) list to disable the mixin.  
