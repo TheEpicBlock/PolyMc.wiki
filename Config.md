@@ -10,6 +10,10 @@ The primary way to configure PolyMc is to disable mixins. This is similar to Lit
 Here is a list of all mixins and what they do:  
 #### `ServerStartMixin`
 This is polymc's hook into the start of the minecraft server. It is used to generate the poly map. *Do not disable this.* It will cause polymc to completely break down. This mixin shouldn't cause any compatibility issues.
+#### `blocks.BlockPolyImplementation`
+This is the actual hook that swaps the serverside block with the clientside one right before it gets sent to the client. Disabling this will result in no blocks being replaced. Used in combination with `blocks.PaletteBlockPolyImplementation`.
+#### `blocks.PaletteBlockPolyImplementation`
+This is the hook that replaces serverside blocks with their clientside one when the chunk is first sent.
 #### `item.CreativeModeHotfix`
 Due to the way minecraft handles moving items in the inventory in creative, the server can accidentally confuse the serverside item with the clientside item. This causes the serverside item to be replaced with the clientside item. This still looks the same, but you'll notice the item has the properties of the clientside item instead of the serverside one. This hotfix attempts to fix some of those issues, making it less likely to happen.
 #### `item.CustomRecipeFix`
