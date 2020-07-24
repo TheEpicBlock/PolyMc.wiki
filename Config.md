@@ -15,6 +15,8 @@ Fabric has a system in place to prevent Fabric clients from joining if the regis
 This allows code that usually only runs clientside create particles when run serverside as well. This mixin is automatically disabled if processSyncedBlockEventServerSide is empty. See also: [`block.ProcessSyncedBlockEventServerSideImplementation`](#blockprocesssyncedblockeventserversideimplementation).
 #### `ServerStartMixin`
 This is polymc's hook into the start of the minecraft server. It is used to generate the poly map. *Do not disable this.* It will cause polymc to completely break down. This mixin shouldn't cause any compatibility issues.
+#### `TagSyncronizePatch`
+This patch prevents modded blocks/items from appearing in tags when they are synchronised to the client. The client will replace any ids it doesn't recognize with `minecraft:air`. This can cause issues. For example: a mod places a block in the swimmable tag. It get's replaced with air and the client now thinks it can swim in air.
 #### `block.BlockPolyImplementation`
 This is the actual hook that swaps the serverside block with the clientside one right before it gets sent to the client. Disabling this will result in no blocks being replaced. Used in combination with `blocks.PaletteBlockPolyImplementation`.
 #### `block.PaletteBlockPolyImplementation`
