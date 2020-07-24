@@ -4,10 +4,13 @@ The default config can be found [here](https://github.com/TheEpicBlock/PolyMc/bl
 
 - [Disabled mixins](#disabled-mixins)
 - [Resourcepack generation settings](#resourcepack)
+- [Miscellaneous settings](#misc)
 
 ## Disabled mixins
 The primary way to configure PolyMc is to disable mixins. This is similar to Lithiums config. Just put the string of the mixin in the [`disabledMixins`](https://github.com/TheEpicBlock/PolyMc/blob/master/src/main/resources/defaultconfig.json#L2) list to disable the mixin.  
 Here is a list of all mixins and what they do:  
+#### `ServerParticlePatch`
+This allows code that usually only runs clientside create particles when run serverside as well. This mixin is automatically disabled if processSyncedBlockEventServerSide is empty. See also: [`block.ProcessSyncedBlockEventServerSideImplementation`](#blockprocesssyncedblockeventserversideimplementation).
 #### `ServerStartMixin`
 This is polymc's hook into the start of the minecraft server. It is used to generate the poly map. *Do not disable this.* It will cause polymc to completely break down. This mixin shouldn't cause any compatibility issues.
 #### `block.BlockPolyImplementation`
@@ -15,7 +18,7 @@ This is the actual hook that swaps the serverside block with the clientside one 
 #### `block.PaletteBlockPolyImplementation`
 This is the hook that replaces serverside blocks with their clientside one when the chunk is first sent.
 #### `block.ProcessSyncedBlockEventServerSideImplementation`
-Implementation for the [processSyncedBlockEventServerSide](#processSyncedBlockEventServerSide) config. THis mixin is automatically disabled if processSyncedBlockEventServerSide is empty.
+Implementation for the [processSyncedBlockEventServerSide](#processSyncedBlockEventServerSide) config. This mixin is automatically disabled if processSyncedBlockEventServerSide is empty. See also: [`ServerParticlePatch`](#serverparticlepatch).
 #### `item.CreativeModeHotfix`
 Due to the way minecraft handles moving items in the inventory in creative, the server can accidentally confuse the serverside item with the clientside item. This causes the serverside item to be replaced with the clientside item. This still looks the same, but you'll notice the item has the properties of the clientside item instead of the serverside one. This hotfix attempts to fix some of those issues, making it less likely to happen.
 #### `item.CustomRecipeFix`
