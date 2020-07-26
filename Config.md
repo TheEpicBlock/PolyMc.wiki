@@ -17,6 +17,8 @@ This allows code that usually only runs clientside create particles when run ser
 This is polymc's hook into the start of the minecraft server. It is used to generate the poly map. *Do not disable this.* It will cause polymc to completely break down. This mixin shouldn't cause any compatibility issues.
 #### `TagSyncronizePatch`
 This patch prevents modded blocks/items from appearing in tags when they are synchronised to the client. The client will replace any ids it doesn't recognize with `minecraft:air`. This can cause issues. For example: a mod places a block in the swimmable tag. It get's replaced with air and the client now thinks it can swim in air.
+#### `block.BlockBreakingPatch`
+Because the client thinks it's holding a stick it might take very long to break a block. This patch prevents the client from taking too long.
 #### `block.BlockPolyImplementation`
 This is the actual hook that swaps the serverside block with the clientside one right before it gets sent to the client. Disabling this will result in no blocks being replaced. Used in combination with `blocks.PaletteBlockPolyImplementation`.
 #### `block.PaletteBlockPolyImplementation`
