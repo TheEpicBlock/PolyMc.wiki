@@ -11,6 +11,8 @@ The primary way to configure PolyMc is to disable mixins. This is similar to Lit
 Here is a list of all mixins and what they do:  
 #### `FabricRegistrySyncDisabler`
 Fabric has a system in place to prevent Fabric clients from joining if the registries don't match. This is normally useful, as you wouldn't want to join a server if you don't have the needed blocks. But with PolyMc it doesn't really matter if you have the mods needed for the blocks. So this patch disables the Fabric Registry Sync so Fabric clients can join normally.
+#### `FabricRemapDisabler`
+Fabric remaps the registries to preserve some ids. This can however cause issues with vanilla ids being moved. This patch removes the remapping completely to prevent issues.
 #### `ServerParticlePatch`
 This allows code that usually only runs clientside create particles when run serverside as well. This mixin is automatically disabled if processSyncedBlockEventServerSide is empty. See also: [`block.ProcessSyncedBlockEventServerSideImplementation`](#blockprocesssyncedblockeventserversideimplementation).
 #### `ServerStartMixin`
