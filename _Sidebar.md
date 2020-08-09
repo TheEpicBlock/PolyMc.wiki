@@ -1,5 +1,5 @@
 [Home](./)  
-[Getting Started](./Getting-started)
+[Getting Started](./Getting-started)  
 [Config](./Config)  
 [Project Status](./Status)  
 [Mod Compat](./ModCompat)  
