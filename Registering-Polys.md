@@ -1,10 +1,11 @@
 A list of the different types of polys, with advice and helpful methods.
 
 ## Registering Polys
-PolyMc is based on the PolyMap, which contains all the different Polys for all the Polyables. The Map is made from the data in the `PolyRegistry`. The `PolyRegistry` is what you're provided in the PolyMc entrypoint and is also what you use to register polys. Besides that the `PolyRegistry` also stores some helper classes. The `CustomModelDataManager` for example. They are here to help aid compatibility, for example by making sure a CustomModelData value isn't used twice.
+You register Polys in your entrypoint using the `PolyRegistry` class. The `PolyRegistry` also contains some helper classes, like the `CustomModelDataManager` that prevents 2 polys using the same value. Look at the `PolyRegistry` class to see the other classes available.  
+*Help for registering per Poly type:*
+* [Item Polys](#item-polys)
 
-You can look in the `PolyRegistry` class to see all the methods it has available.
-## Item polys
+## Item Polys
 PolyMc provides quite good support for items out of the box. There may be some cases in which you want to modify the poly used however. In most cases it's best to use the `CustomModelDataPoly` as a base.
 Example: changing the item used on the client
 ```
