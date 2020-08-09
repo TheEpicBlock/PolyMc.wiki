@@ -1,3 +1,4 @@
+[Home](./)  
 [Project Status](./Status)  
 [Config](./Config)  
 [Mod Compat](./ModCompat)  
