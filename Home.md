@@ -1,4 +1,4 @@
-What if you could install mods on a server, without needing it on the client? PolyMc attempts to do that. 
+*What if you could install mods on a server, without needing it on the client? PolyMc attempts to do that.*
 
 
 
