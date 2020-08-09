@@ -1,0 +1,3 @@
+PolyMc is made to work out of the box. The only thing that you need to do is to set up the resourcepack.  
+Run the `/polymc gen_resource` and the resourcepack should appear in the `resource` folder. This folder should be in the same level as the config folder. You'll need to add a mcmeta to complete the resourcepack. Then you can copy it into your local resourcepack folder or host and link it on your server.  
+Don't forget to check the [mod compat](./ModCompat) page if you're experiencing compatibility issues.
