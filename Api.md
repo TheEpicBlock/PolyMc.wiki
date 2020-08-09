@@ -19,4 +19,6 @@ Example coming here
 PolyMc currently provides 2 hooks in the entrypoint. One is to register polys and one is to register mod specific resources. 
 
 ## Registering Polys
-PolyMc is based on the Pply
+PolyMc is based on the PolyMap, which contains all the different Polys for all the Polyables. The Map is made from the data in the `insert name here`. The `insert name here` is what you're provided in the PolyMc entrypoint and is also what you use to register polys. Besides that the `insert name here` also stores some helper classes. The `Custommodeldata thingy` for example. They are here to help aid compatibility, by making sure a custommodeldata value isn't used twice for example.
+
+You can look in the `insert name here` class to see all the methods it has available. 
