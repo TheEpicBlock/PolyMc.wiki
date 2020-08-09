@@ -9,10 +9,10 @@ Blocks are being worked on. Full blocks already work completely. Transparent ful
 ## GUIs <img align="right" width="400" height="20" src="https://raw.githubusercontent.com/wiki/TheEpicBlock/PolyMc/Images/Red.png">
 GUIs are being worked on. Any modded gui will currently display as a furnace gui and are not useable.
 ## Entities <img align="right" width="400" height="20" src="https://raw.githubusercontent.com/wiki/TheEpicBlock/PolyMc/Images/Red.png">
-Entities are not supported yet. It is unknown what will happen when trying to display a modded entity.
+Entities are not supported yet. They will probably display as a pig.
 ## Sounds <img align="right" width="400" height="20" src="https://raw.githubusercontent.com/wiki/TheEpicBlock/PolyMc/Images/Red.png">
 Custom sounds won't crash the client and won't do anything. PolyMc will provide support for custom sounds soon.
-## Recipes <img align="right" width="400" height="20" src="https://raw.githubusercontent.com/wiki/TheEpicBlock/PolyMc/Images/Orange.png">
-Custom recipes will work in a crafting table or other crafting station. But when using custom recipe *types* (custom serializer), your recipe won't display in the clients recipe book.
+## Recipes <img align="right" width="400" height="20" src="https://raw.githubusercontent.com/wiki/TheEpicBlock/PolyMc/Images/Green.png">
+Custom recipes will work in a crafting table or other crafting station.
 ## Packets <img align="right" width="400" height="20" src="https://raw.githubusercontent.com/wiki/TheEpicBlock/PolyMc/Images/Orange.png">
 Custom packets won't crash the client. But they do spam the console. In the future PolyMc will block any custom packets.
