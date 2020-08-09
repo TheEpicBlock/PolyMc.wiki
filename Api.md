@@ -6,3 +6,12 @@ PolyMc will try its best to convert modded items, blocks, etc into things the cl
 PolyMc is based on polys. Polys define how a block, item or other thing should be translated into something a vanilla client can understand. Anything that can be polyd will be referred to as a polyable.
 
 ## Getting set up
+Firstly you'll need to import the Api from Jitpack:
+```
+Need to put instructions here
+```
+
+Then you need to make an entrypoint in your `fabric.mod.json`.
+```
+Examplw
+```
