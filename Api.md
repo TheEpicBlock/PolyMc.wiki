@@ -16,9 +16,4 @@ Then you need to make an entrypoint in your `fabric.mod.json`.
 Example coming here
 ```
 
-PolyMc currently provides 2 hooks in the entrypoint. One is to register polys and one is to register mod specific resources. 
-
-## Registering Polys
-PolyMc is based on the PolyMap, which contains all the different Polys for all the Polyables. The Map is made from the data in the `PolyRegistry`. The `PolyRegistry` is what you're provided in the PolyMc entrypoint and is also what you use to register polys. Besides that the `PolyRegistry` also stores some helper classes. The `CustomModelDataManager` for example. They are here to help aid compatibility, for example by making sure a CustomModelData value isn't used twice.
-
-You can look in the `PolyRegistry` class to see all the methods it has available.
+PolyMc currently provides 2 hooks in the entrypoint. One is to [register polys](../Registering-Polys) and one is to register mod specific resources. 
