@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="10cm"
+   height="10cm"
+   viewBox="0 0 100 99.999997"
+   version="1.1"
+   id="svg16"
+   inkscape:version="0.92.4 (5da689c313, 2019-01-14)"
+   sodipodi:docname="api.svg">
+  <defs
+     id="defs10">
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="-26.155316 : 118.73086 : 1"
+       inkscape:vp_y="0 : 1708.1956 : 0"
+       inkscape:vp_z="153.729 : 118.73086 : 1"
+       inkscape:persp3d-origin="63.786849 : 90.260924 : 1"
+       id="perspective3753" />
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="0.98994949"
+     inkscape:cx="157.76569"
+     inkscape:cy="205.34674"
+     inkscape:document-units="mm"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     units="cm"
+     inkscape:snap-global="true"
+     inkscape:window-width="1366"
+     inkscape:window-height="713"
+     inkscape:window-x="0"
+     inkscape:window-y="27"
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata13">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(0,-197.00002)">
+    <circle
+       style="fill:#483737;stroke-width:0.26363525"
+       id="path3732"
+       cx="50"
+       cy="247.00002"
+       r="50" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="27.528759"
+       y="224.83725"
+       id="text3785"><tspan
+         sodipodi:role="line"
+         id="tspan3783"
+         x="27.528759"
+         y="234.20102"
+         style="stroke-width:0.26458332"></tspan></text>
+    <rect
+       style="fill:#d42aff;stroke:none;stroke-width:0.26458332"
+       id="rect4048"
+       width="8.5526247"
+       height="33.141422"
+       x="45.168549"
+       y="242.47704" />
+    <circle
+       style="fill:#d42aff;stroke:none;stroke-width:0.26458332"
+       id="path4052"
+       cx="49.54731"
+       cy="275.54987"
+       r="7.9375" />
+    <rect
+       y="33.2197"
+       x="-250.66185"
+       height="33.141422"
+       width="8.5526247"
+       id="rect4054"
+       style="fill:#d42aff;stroke:none;stroke-width:0.26458332"
+       transform="rotate(-90)" />
+    <rect
+       transform="scale(-1)"
+       style="fill:#d42aff;stroke:none;stroke-width:0.26458332"
+       id="rect4058"
+       width="8.5526247"
+       height="33.141422"
+       x="-66.361122"
+       y="-250.66185" />
+    <rect
+       y="-250.66185"
+       x="-41.772324"
+       height="33.141422"
+       width="8.5526247"
+       id="rect4060"
+       style="fill:#d42aff;stroke:none;stroke-width:0.26458332"
+       transform="scale(-1)" />
+    <circle
+       r="7.9375"
+       cy="217.15254"
+       cx="62.177086"
+       id="circle4062"
+       style="fill:#d42aff;stroke:none;stroke-width:0.26458332" />
+    <circle
+       style="fill:#d42aff;stroke:none;stroke-width:0.26458332"
+       id="circle4064"
+       cx="37.041668"
+       cy="217.15254"
+       r="7.9375" />
+  </g>
+</svg>
