@@ -15,4 +15,4 @@ public void registerPolys(PolyRegistry registry) {
     registry.registerItemPoly(moddedItem, new CustomModelDataPoly(registery.getCMDManager(), moddedItem, Items.DIAMOND_SWORD))
 }
 ```
-This will Poly your item as usual, just using a diamond sword instead of a stick.
+This will Poly your item as usual, just using a diamond sword instead of a stick. It will automatically allocate a CMD value for it.
