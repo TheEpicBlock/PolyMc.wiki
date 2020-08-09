@@ -13,5 +13,10 @@ Need to put instructions here
 
 Then you need to make an entrypoint in your `fabric.mod.json`.
 ```
-Examplw
+Example coming here
 ```
+
+PolyMc currently provides 2 hooks in the entrypoint. One is to register polys and one is to register mod specific resources. 
+
+## Registering Polys
+PolyMc is based on the Pply
