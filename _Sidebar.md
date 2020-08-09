@@ -1,6 +1,7 @@
 [Home](./)  
-[Project Status](./Status)  
+[Getting Started](./Getting-started)
 [Config](./Config)  
+[Project Status](./Status)  
 [Mod Compat](./ModCompat)  
 [Api](./api)  
 [`Registering Polys`](./Registering-Polys)  
