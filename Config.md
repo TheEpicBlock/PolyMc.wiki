@@ -9,6 +9,8 @@ The default config can be found [here](https://github.com/TheEpicBlock/PolyMc/bl
 ## Disabled mixins
 The primary way to configure PolyMc is to disable mixins. This is similar to Lithiums config. Just put the string of the mixin in the [`disabledMixins`](https://github.com/TheEpicBlock/PolyMc/blob/master/src/main/resources/defaultconfig.json#L2) list to disable the mixin.  
 Here is a list of all mixins and what they do:  
+#### `CustomPacketDisabler`
+This mixin checks all plugin channel packets and checks if it's in the vanilla namespace. If it isn't, it will block it. The custom packets aren't harmful, but they increase bandwidth usage and spam the clients console. This mixin is disabled by default as it can cause issues with certain mods that communicate with a client mod. A mod that instructs the client to disable a certain feature for example.
 #### `FabricRegistrySyncDisabler`
 Fabric has a system in place to prevent Fabric clients from joining if the registries don't match. This is normally useful, as you wouldn't want to join a server if you don't have the needed blocks. But with PolyMc it doesn't really matter if you have the mods needed for the blocks. So this patch disables the Fabric Registry Sync so Fabric clients can join normally.
 #### `FabricRemapDisabler`
