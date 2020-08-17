@@ -23,7 +23,7 @@ dependencies {
 Then register to the PolyMc entrypoint in the `fabric.mod.json`.
 ```json
   "entrypoints": {
-    "poly-mc": [
+    "polymc": [
       "io.github.theepicblock.ExampleEntrypoint"
     ]
   }
