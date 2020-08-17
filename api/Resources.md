@@ -11,8 +11,9 @@ The ResourcePackMaker has, in general, 3 types of methods. getX, hasX and copyX.
 `getX`  provides a way to directly access a resource from a mod. This can be used to get the names of models from a blockstate file. To then use in the new blockstate file, for example.  
 `hasX`  can check if a resource exists.
 `copyX` gets the resource and pastes it directly into the new resourcepack.
+There are subsets of these classes that provide extra utility. See the javadoc for each of these methods. Pay great attention to what value should be given as the `path`.
 ```
-getFile ----> getAsset
+getFile -----> getAsset
 
                          +------> copyTexture
                          |
@@ -21,7 +22,21 @@ copyFile ----> copyAsset -------> copyModel -------> copyItemModel
          |
          +---> importArtificePack
 
-checkFile --> checkAsset
-
+checkFile ---> checkAsset
 ```
-An overview of classes in the `ResourcePackMaker`
+An overview of classes in the `ResourcePackMaker`.
+
+## Pending system™
+Sometimes a file needs to be appended to and edited by multiple locations. Take CustomModelData for example. Every CMD value that's used needs to be registered to the source item. That's why the pending system™ exists. It contains a list of objects representing json mapped to identifiers representing where that json should be. In the case of CMD, it would get the `JsonModel` from the pending system™ and add the CMD value to that. Then at the end of the resourcepack generation it will save those to disk. You're not required to use the pending system. It should however always be used for minecraft classes.  
+```
+pending system™                                                   
++------------------------------------------------------+          
+|hasPendingModel                                       |          
+|putPendingModel -------> getOrDefaultPendingItemModel |          
+|getPendingModel                                       |          
+|                                                      |          
+|hasPendingBlockState                                  |          
+|putPendingBlockState --> getOrDefaultPendingBlockState|          
+|getPendingBlockState                                  |          
++------------------------------------------------------+ 
+```
