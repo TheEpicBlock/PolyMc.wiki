@@ -9,14 +9,30 @@ For any questions, you can reach me in the #PolyMc channel in the badge below or
 PolyMc is based on polys. Polys define how a block, item or other thing should be translated into something a vanilla client can understand. Anything that can be polyd will be referred to as a polyable.
 
 ## Getting set up
-Firstly you'll need to import the Api from Jitpack:
-```
-Need to put instructions here
-```
+Firstly you'll need to import the Api from Jitpack. `VERSION` is the version of PolyMc you need.  
+![GitHub release (latest by date)](https://img.shields.io/github/v/release/TheEpicBlock/PolyMc?label=latest%20release)  
+```gradle
+repositories {
+    maven { url 'https://jitpack.io' }
+}
 
-Then you need to make an entrypoint in your `fabric.mod.json`.
+dependencies {
+    modImplementation 'com.github.TheEpicBlock:PolyMc:VERSION'
+}
 ```
-Example coming here
+Then register to the PolyMc entrypoint in the `fabric.mod.json`.
+```json
+  "entrypoints": {
+    "poly-mc": [
+      "io.github.theepicblock.ExampleEntrypoint"
+    ]
+  }
+```
+Optionally, you can also list PolyMc as a dependency if it's absolutely needed for your mod to function. This will cause a hard failure if PolyMc isn't present. Replace `depends` with `recommends` for a soft failure. [See](https://fabricmc.net/wiki/documentation:fabric_mod_json_spec)
+```json
+  "depends": {
+    "polymc": ">=2.3.0"
+  },
 ```
 
 PolyMc currently provides 2 hooks in the entrypoint. One is to [register polys](../Registering-Polys) and one is to register mod specific resources. 
