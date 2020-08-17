@@ -10,7 +10,7 @@ PolyMc is based on polys. Polys define how a block, item or other thing should b
 
 ## Getting set up
 Firstly you'll need to import the Api from Jitpack. `VERSION` is the version of PolyMc you need.  
-![GitHub release (latest by date)](https://img.shields.io/github/v/release/TheEpicBlock/PolyMc?label=latest%20release)  
+<a href="https://github.com/TheEpicBlock/PolyMc/releases/">![latest release](https://img.shields.io/github/v/release/TheEpicBlock/PolyMc?style=flat-square&label=latest%20release)</a>   
 ```gradle
 repositories {
     maven { url 'https://jitpack.io' }
