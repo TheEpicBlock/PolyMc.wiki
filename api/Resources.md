@@ -22,6 +22,8 @@ copyFile ----> copyAsset -------> copyModel -------> copyItemModel
          |
          +---> importArtificePack
 
+copyFolder --> importAssetFolder
+
 checkFile ---> checkAsset
 ```
 An overview of classes in the `ResourcePackMaker`.
