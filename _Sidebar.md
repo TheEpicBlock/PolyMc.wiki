@@ -5,3 +5,4 @@
 [Mod Compat](./ModCompat)  
 [Api](./api)  
 [`Registering Polys`](./Registering-Polys)  
+[`Resource packs`](./Resources)
