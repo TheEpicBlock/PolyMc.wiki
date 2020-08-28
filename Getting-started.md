@@ -4,7 +4,8 @@ Install the jar from the [latest github release](https://github.com/TheEpicBlock
 ## Installing the resourcepack
 The resourcepack is absolutely needed to give correct visuals on the client. PolyMc can automatically generate the resourcepack, but it's up to you to distribute it to your players.
 
-Run the `/polymc gen_resource` command and the resourcepack should appear in the `resource` folder. It will be in the same level as the config folder. You'll need to add a [mcmeta](https://minecraft.gamepedia.com/Tutorials/Creating_a_resource_pack#Creating_an_MCMETA_file) to complete the resourcepack. Then you can copy it into your local resourcepack folder or host and link it on your server.  
+Run the `/polymc gen_resource` command and the resourcepack should appear in the `resource` folder. It will be in the same level as the config folder. You'll need to add a [mcmeta](https://minecraft.gamepedia.com/Tutorials/Creating_a_resource_pack#Creating_an_MCMETA_file) to complete the resourcepack.
+You can then copy it into your local resourcepack folder. Or you can host it and link it in your server.properties.  
 Don't forget to check the [mod compat](./ModCompat) page if you're experiencing compatibility issues.
 
 ## Support
