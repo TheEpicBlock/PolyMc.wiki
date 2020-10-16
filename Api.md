@@ -17,7 +17,7 @@ repositories {
 }
 
 dependencies {
-    modImplementation 'com.github.TheEpicBlock:PolyMc:VERSION'
+    modImplementation "com.github.TheEpicBlock:PolyMc:VERSION"
 }
 ```
 Then register to the PolyMc entrypoint in the `fabric.mod.json`.
