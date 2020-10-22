@@ -3,9 +3,9 @@
 <img align="left" width="20" height="20" src="https://raw.githubusercontent.com/wiki/TheEpicBlock/PolyMc/Images/Orange.png"> These won't crash the client. You can still play with these but you might not be able to fully use them.  
 <img align="left" width="20" height="20" src="https://raw.githubusercontent.com/wiki/TheEpicBlock/PolyMc/Images/Red.png"> PolyMc doesn't support this yet. They might crash the client, they might not.
 ## Items <img align="right" width="400" height="20" src="https://raw.githubusercontent.com/wiki/TheEpicBlock/PolyMc/Images/Green.png">
-95% of tested items work fully with a vanilla client. For some advanced items they might not display properly though.
+95% of tested items work fully with a vanilla client. For some advanced items with custom renderers they might not display properly though.
 ## Blocks <img align="right" width="400" height="20" src="https://raw.githubusercontent.com/wiki/TheEpicBlock/PolyMc/Images/Orange.png">
-Blocks are being worked on. Full blocks already work completely. Transparent full blocks kind of work. Other blocks will just display as stone.
+Blocks are being worked on. Full blocks already work completely. Transparent full blocks kind of work. There is partial support for blocks without collision together with a few other specific shapes. Other blocks will just display as stone.
 ## GUIs <img align="right" width="400" height="20" src="https://raw.githubusercontent.com/wiki/TheEpicBlock/PolyMc/Images/Red.png">
 GUIs are being worked on. Any modded gui will currently display as a furnace gui and are not useable.
 ## Entities <img align="right" width="400" height="20" src="https://raw.githubusercontent.com/wiki/TheEpicBlock/PolyMc/Images/Red.png">
