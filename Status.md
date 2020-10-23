@@ -15,4 +15,4 @@ Custom sounds won't crash the client and won't do anything. PolyMc will provide 
 ## Recipes <img align="right" width="400" height="20" src="https://raw.githubusercontent.com/wiki/TheEpicBlock/PolyMc/Images/Green.png">
 Custom recipes will work in a crafting table or other crafting station.
 ## Packets <img align="right" width="400" height="20" src="https://raw.githubusercontent.com/wiki/TheEpicBlock/PolyMc/Images/Green.png">
-Custom packets don't do harm and will be ignored by the client. Look [here](https://github.com/TheEpicBlock/PolyMc/wiki/Config#custompacketdisabler) for the advantages of doing this.
+Custom packets don't do harm and will be ignored by the client. Using the config they can be disabled completely. Look [here](https://github.com/TheEpicBlock/PolyMc/wiki/Config#custompacketdisabler) for the advantages of doing this.
