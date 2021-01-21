@@ -1,3 +1,6 @@
+## This wiki is deprecated
+This page doesn't exist anymore. You can find the new wiki [here](https://theepicblock.github.io/PolyMc/))
+
 # Mod Compatibility
 This page describes what mods PolyMc is compatible with and which not.
 ## Artifice
